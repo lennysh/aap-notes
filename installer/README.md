@@ -35,7 +35,7 @@ installer/
 | 2.4 | [AAP24/rpm](AAP24/rpm/README.md) · [`service-order`](AAP24/rpm/service-order.md) | — | [openshift/AAP24](../openshift/AAP24/README.md) |
 | 2.5 | [AAP25/rpm](AAP25/rpm/README.md) · [`service-order`](AAP25/rpm/service-order.md) | [AAP25/containerized](AAP25/containerized/README.md) · [`service-order`](AAP25/containerized/service-order.md) | [openshift/AAP25](../openshift/AAP25/README.md) |
 | 2.6 | [AAP26/rpm](AAP26/rpm/README.md) · [`service-order`](AAP26/rpm/service-order.md) | [AAP26/containerized](AAP26/containerized/README.md) · [`extra-settings`](AAP26/containerized/extra-settings.md) · [`service-order`](AAP26/containerized/service-order.md) | [openshift/AAP26](../openshift/AAP26/README.md) |
-| 2.7 | — | [AAP27/containerized](AAP27/containerized/README.md) · [`extra-settings`](AAP27/containerized/extra-settings.md) · [`service-order`](AAP27/containerized/service-order.md) | [openshift/AAP27](../openshift/AAP27/README.md) |
+| 2.7 | — | [AAP27/containerized](AAP27/containerized/README.md) · [`extra-settings`](AAP27/containerized/extra-settings.md) · [`service-order`](AAP27/containerized/service-order.md) · [`topology`](AAP27/containerized/topology-enterprise.md) | [openshift/AAP27](../openshift/AAP27/README.md) |
 
 ## Scripts
 
